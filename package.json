@@ -1,0 +1,15 @@
+{
+  "CloudLinkMonitorLocal": {
+    "name": "目录实时监控-字幕增强版",
+    "description": "监控目录文件变化，自动转移媒体文件，并将同名前缀或同集数字幕硬链接到目标目录，字幕命名跟随视频并保留语言后缀。",
+    "labels": "文件管理",
+    "version": "3.0.4",
+    "icon": "Linkease_A.png",
+    "author": "thsrite, local",
+    "level": 1,
+    "system_version": ">=3.0.0",
+    "history": {
+      "v3.0.4": "修复整理实际成功但因旧兼容接口返回指纹变化而误报入库失败的问题。"
+    }
+  }
+}
